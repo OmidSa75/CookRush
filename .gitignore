@@ -224,3 +224,4 @@ __marimo__/
 # Added by code-review-graph
 .code-review-graph/
 .env
+.directory
